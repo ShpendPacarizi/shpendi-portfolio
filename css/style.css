@@ -1,0 +1,486 @@
+
+/* =========================================
+   GLOBAL SETTINGS
+========================================= */
+
+:root {
+    --primary-color: #0d6efd;
+    --dark-color: #17191c;
+    --light-color: #f5f6f8;
+    --text-color: #343a40;
+    --white-color: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--text-color);
+    background-color: var(--white-color);
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    min-height: 70px;
+    background-color: var(--dark-color) !important;
+    padding: 12px 0;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    color: var(--white-color) !important;
+    font-size: 22px;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav {
+    gap: 15px;
+}
+
+.navbar .nav-link {
+    color: #d5d5d5 !important;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 12px !important;
+    transition: 0.3s ease;
+}
+
+.navbar .nav-link:hover {
+    color: var(--primary-color) !important;
+}
+
+.navbar .nav-link.active {
+    color: var(--white-color) !important;
+}
+
+   .navbar-toggler-icon {
+        border-color: rgba(255, 255, 255, 0.5);
+        color: white !important;
+    }
+/* =========================================
+   GENERAL SECTIONS
+========================================= */
+
+.page-section {
+    width: 100%;
+    min-height: 100vh;
+    padding-top: 70px;
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.page-section > .container {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+
+/* =========================================
+   HOMEPAGE
+========================================= */
+
+.homepage {
+    background-color: var(--white-color);
+}
+
+.homepage h1 {
+    color: var(--dark-color);
+    font-size: 55px;
+    letter-spacing: -1.5px;
+}
+
+.homepage h2 {
+    color: var(--primary-color);
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.homepage .lead {
+    color: #666;
+    line-height: 1.9;
+    max-width: 650px;
+    font-size: 18px;
+}
+
+.homepage .text-uppercase {
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.profile-image {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 180px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    transition: 0.4s ease;
+}
+
+.profile-image:hover {
+    transform: translateY(-5px);
+}
+
+.homepage .hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    align-items: center;
+}
+
+.homepage .hero-buttons .btn-main {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #000000;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.homepage .hero-buttons .btn-main:hover {
+    background-color: #333333;
+    border-color: #333333;
+    color: #ffffff;
+}
+
+/* =========================================
+   ABOUT ME
+========================================= */
+
+.about-section {
+    background-color: var(--light-color);
+}
+
+.about-section h2 {
+    color: var(--dark-color);
+}
+
+.about-section .text-uppercase {
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.about-section .lead {
+    max-width: 850px;
+    color: #666;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.about-section .row.mt-5 {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.about-section .row.mt-5 i {
+    color: var(--primary-color);
+    transition: 0.3s ease;
+}
+
+.about-section .row.mt-5 .col-md-4:hover i {
+    transform: translateY(-7px);
+}
+
+.about-section h4 {
+    font-size: 21px;
+    font-weight: 600;
+    color: var(--dark-color);
+}
+
+.about-section .row.mt-5 p {
+    color: #777;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+
+
+
+/* =========================================
+   PROJECTS
+========================================= */
+
+.projects-section {
+    background-color: var(--white-color);
+}
+
+.projects-section h2 {
+    color: var(--dark-color);
+}
+
+.projects-section .text-uppercase {
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.projects-section .lead {
+    color: #777;
+    font-size: 16px;
+}
+
+.projects-section .card {
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    background-color: var(--white-color);
+    transition: 0.3s ease;
+}
+
+.projects-section .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.10) !important;
+}
+
+.projects-section .card-body {
+    padding: 30px;
+}
+
+.projects-section .card i {
+    color: var(--primary-color);
+}
+
+.projects-section .card-title {
+    color: var(--dark-color);
+    font-size: 21px;
+    font-weight: 600;
+}
+
+.projects-section .card-text {
+    color: #777;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+
+.project-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px 8px 0 0;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-section {
+    background-color: var(--light-color);
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.contact-section h2 {
+    color: var(--dark-color);
+}
+
+.contact-section .text-uppercase {
+    color: var(--primary-color);
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.contact-section .lead {
+    color: #666;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.contact-section .btn {
+    padding: 13px 28px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.social-link {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 45px;
+    height: 45px;
+
+    margin: 0 7px;
+
+    border-radius: 50%;
+    background-color: var(--dark-color);
+    color: var(--white-color);
+
+    font-size: 19px;
+    transition: 0.3s ease;
+}
+
+.social-link:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    transform: translateY(-5px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.site-footer {
+    width: 100%;
+    background-color: var(--dark-color);
+    color: #bdbdbd;
+    padding: 22px 0;
+    margin-top: auto;
+    font-size: 14px;
+}
+
+.site-footer p {
+    color: #bdbdbd;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        gap: 5px;
+        padding-top: 15px;
+    }
+
+    .navbar .nav-link {
+        padding: 9px 0 !important;
+    }
+
+    .homepage h1 {
+        font-size: 43px;
+    }
+
+    .profile-image {
+        width: 290px;
+        height: 380px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+
+    .page-section {
+        min-height: 100vh;
+        height: auto;
+        padding-top: 70px;
+    }
+
+    .homepage {
+        text-align: center;
+    }
+
+    .homepage h1 {
+        font-size: 36px;
+    }
+
+    .homepage h2 {
+        font-size: 24px;
+    }
+
+    .homepage .lead {
+        font-size: 16px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .profile-image {
+        width: 230px;
+        height: 290px;
+        margin-bottom: 15px;
+    }
+
+    .about-section .lead {
+        font-size: 16px;
+    }
+
+    .projects-section .card {
+        margin-bottom: 10px;
+    }
+
+    .contact-section .lead {
+        font-size: 16px;
+    }
+
+    .contact-section {
+        padding-bottom: 0;
+    }
+
+    .site-footer {
+        margin-top: 50px;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .homepage h1 {
+        font-size: 30px;
+    }
+
+    .profile-image {
+        width: 200px;
+        height: 260px;
+    }
+
+    .display-4 {
+        font-size: 34px;
+    }
+
+    .display-3 {
+        font-size: 38px;
+    }
+
+}
+
+
+
+.carousel-inner img{
+      display: block;
+      max-width: 768px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .carousel-control-next-icon, .carousel-control-prev-icon {
+        background-color: black;
+    }
